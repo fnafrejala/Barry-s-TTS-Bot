@@ -1,0 +1,1 @@
+"F:\sdssad\aud" /b /a:-d /s > "F:\sdssad\aud\files.txt"
