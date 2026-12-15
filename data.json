@@ -1,0 +1,68 @@
+{
+ "servers": {
+  "1104184412721131610": {
+   "autoread": false,
+   "greetings": true,
+   "translate": true
+  },
+  "1549943000241803376": {
+   "autoread": true,
+   "greetings": true,
+   "translate": false
+  }
+ },
+ "modes": {
+  "901926135519129640": {
+   "engine": "sam",
+   "lang": "en"
+  },
+  "1439062100021346415": {
+   "engine": "espeak",
+   "lang": "en"
+  },
+  "1443586243811213439": {
+   "engine": "espeak",
+   "lang": "en"
+  },
+  "1243979804622061689": {
+   "engine": "espeak",
+   "lang": "en"
+  },
+  "1514732311885774882": {
+   "engine": "espeak",
+   "lang": "en"
+  }
+ },
+ "memeUsers": [
+  "1443586243811213439",
+  "901926135519129640",
+  "1519796574333567105",
+  "1514732311885774882"
+ ],
+ "voices": {
+  "1439062100021346415": {
+   "pitch": 64,
+   "speed": 72,
+   "mouth": 128,
+   "throat": 128
+  },
+  "901926135519129640": {
+   "pitch": 64,
+   "speed": 62,
+   "mouth": 184,
+   "throat": 204
+  },
+  "1443586243811213439": {
+   "pitch": 60,
+   "speed": 92,
+   "mouth": 190,
+   "throat": 190
+  },
+  "1519796574333567105": {
+   "pitch": 58,
+   "speed": 81,
+   "mouth": 206,
+   "throat": 100
+  }
+ }
+}
