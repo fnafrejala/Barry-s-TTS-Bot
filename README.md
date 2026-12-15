@@ -1,4 +1,4 @@
-# SAM Discord TTS Bot
+# Barry's TTS Bot (Better TTS Bot Revival)
 
 ## Setup
 1. Install Node.js 22.12 or newer.
